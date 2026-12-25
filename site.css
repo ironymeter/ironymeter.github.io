@@ -2,7 +2,16 @@
 @font-face{font-family:'Bricolage Grotesque';font-weight:700;font-display:swap;src:url(/fonts/bricolage-grotesque-latin-700-normal.woff2) format('woff2')}
 @font-face{font-family:'Literata';font-weight:400;font-display:swap;src:url(/fonts/literata-latin-400-normal.woff2) format('woff2')}
 @font-face{font-family:'Literata';font-weight:600;font-display:swap;src:url(/fonts/literata-latin-600-normal.woff2) format('woff2')}
+:root{color-scheme:only light}
 img{height:auto}
 body{margin:0;background:#F2F5F8}
 a{color:#24357E}a:hover{color:#A61E3A}
 a:focus-visible{outline:3px solid #E0A11B;outline-offset:3px}
+@media (max-width:640px){
+header nav{gap:0 16px!important;font-size:16px!important}
+main>section:first-child:has(h1>span){padding-top:20px!important;padding-bottom:44px!important}
+main>section:first-child>div:first-child:has(h1){padding-top:24px!important;padding-bottom:36px!important}
+main h1>span>span:not([aria-hidden]){padding:6px 0!important}
+main h1>span>span[aria-hidden]{flex-basis:100%!important;min-height:0!important;padding:5px 0;gap:5px!important;margin:4px 0 10px}
+main h1>span>span[aria-hidden]>span{height:10px!important}
+}
