@@ -1,0 +1,2 @@
+/* The email address is put together only when someone clicks, so it never sits in the page for bots to copy. */
+document.addEventListener("click",function(e){var a=e.target.closest("[data-mail]");if(!a||a.dataset.done)return;var m=["moc.lapjarnarak","narak"].map(function(s){return s.split("").reverse().join("")}).reverse().join(String.fromCharCode(64));a.href="mailto:"+m+(a.dataset.mail?"?subject="+encodeURIComponent(a.dataset.mail):"");a.removeAttribute("target");a.dataset.done=1;if(a.dataset.mail===""||a.dataset.show!==undefined){e.preventDefault();a.textContent=m}});
